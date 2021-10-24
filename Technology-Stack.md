@@ -1,4 +1,4 @@
-TECHNOLOGY STACK as of 10/24/2021  
+**TECHNOLOGY STACK as of 10/24/2021**  
 
 **FRAMEWORK:**  
 * FireBase + NodeJS  
@@ -17,4 +17,4 @@ TECHNOLOGY STACK as of 10/24/2021
 **SECURITY:**  
 * OAuth 2.0, FireBase Auth  
 **HOSTING:**  
-> * GCP(via Firebase Hosting)  
+* GCP(via Firebase Hosting)  
