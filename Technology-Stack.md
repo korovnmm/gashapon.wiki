@@ -1,20 +1,20 @@
 TECHNOLOGY STACK as of 10/24/2021  
 
-** FRAMEWORK: **
-* FireBase + NodeJS  
+**FRAMEWORK:**
+> * FireBase + NodeJS  
 **DATABASE:**  
-* NoSQL(Firestore)-migrate to MongoDB if time allows  
+> * NoSQL(Firestore)-migrate to MongoDB if time allows  
 **BACKEND LANGUAGES:**  
-* Javascript/Typescript  
+> * Javascript/Typescript  
 **FRONTEND LANGUAGES:**  
-* JavaScript, HTML, CSS, Typescript  
+> * JavaScript, HTML, CSS, Typescript  
 **UI:**  
-* React, Bootstrap, WebGL -if time allows  
+> * React, Bootstrap, WebGL -if time allows  
 **IDE:**  
-* IntelliJ, Visual Studio Code  
+> * IntelliJ, Visual Studio Code  
 **VERSIONING:**  
-* Github  
+> * Github  
 **SECURITY:**  
-* OAuth 2.0, FireBase Auth  
+> * OAuth 2.0, FireBase Auth  
 **HOSTING:**  
-* GCP(via Firebase Hosting)  
+> * GCP(via Firebase Hosting)  
