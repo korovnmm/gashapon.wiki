@@ -1,3 +1,4 @@
+TECHNOLOGY STACK as of 10/24/2021
 **FRAMEWORK:**  
 * FireBase + NodeJS  
 **DATABASE:**  
