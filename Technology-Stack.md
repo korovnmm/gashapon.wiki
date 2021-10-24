@@ -1,18 +1,18 @@
-FRAMEWORK:
+**FRAMEWORK:**
 * FireBase + NodeJS
-DATABASE:
+**DATABASE:**
 * NoSQL(Firestore)-migrate to MongoDB if time allows
-BACKEND LANGUAGES:
+**BACKEND LANGUAGES:**
 * Javascript/Typescript
-FRONTEND LANGUAGES:
+**FRONTEND LANGUAGES:**
 * JavaScript, HTML, CSS, Typescript
-UI:
+**UI:**
 * React, Bootstrap, WebGL -if time allows
-IDE:
+**IDE:**
 * IntelliJ, Visual Studio Code
-VERSIONING:
+**VERSIONING:**
 * Github
-SECURITY:
+**SECURITY:**
 * OAuth 2.0, FireBase Auth
-HOSTING:
+**HOSTING:**
 * GCP(via Firebase Hosting)
