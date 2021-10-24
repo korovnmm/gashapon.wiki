@@ -1,5 +1,6 @@
 TECHNOLOGY STACK as of 10/24/2021  
-**FRAMEWORK:**  
+
+** FRAMEWORK: **
 * FireBase + NodeJS  
 **DATABASE:**  
 * NoSQL(Firestore)-migrate to MongoDB if time allows  
