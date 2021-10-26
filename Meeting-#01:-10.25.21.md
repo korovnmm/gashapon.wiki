@@ -1,6 +1,6 @@
-# Month Dayth, 2021
+# October 25-26th, 2021
 **Attendees**: Adrienne, Mikhail, My  
-**Location**: 
+**Location**: Zoom, Discord
 
 
 ***
