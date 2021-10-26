@@ -10,9 +10,9 @@
 * My:
 
 ## Goals ("What I expect to accomplish by next stand-up meeting"):
-* Adrienne:
-* Mikhail:
-* My:
+* Adrienne: Write technical stories for shopkeeper
+* Mikhail: Size stories (add points) and break stories up into smaller ones where needed.
+* My: Technical stories for buyer
 
 ## Challenges ("What obstacles are slowing me down")
 * Adrienne:
